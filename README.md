@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://ogangaalbert.github.io/albert-oganga-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-1C5F96?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Albert Oganga's Engineering Portfolio" /></a>
   <a href="https://www.linkedin.com/in/albert-oganga/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:ogangaalbert005@gmail.com"><img src="https://img.shields.io/badge/Email-ogangaalbert005%40gmail.com-167D8D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Albert" /></a>
-  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/Public_Repos-CAD_%7C_C%2B%2B_%7C_Python_%7C_MATLAB-1C5F96?style=for-the-badge" alt="Public Engineering Repositories" /></a>
 </p>
 
 <p align="center">
@@ -167,6 +167,6 @@ Built, debugged, and ran 72-hour Slurm/CUDA `LAMMPS + CHGNet + IRIDIA` simulatio
 
 ---
 
-<p align="center"><strong>Interested in collaborating on mechanical design, embedded sensing, thermal systems, or computational materials?</strong><br><a href="mailto:ogangaalbert005@gmail.com">ogangaalbert005@gmail.com</a> · <a href="https://www.linkedin.com/in/albert-oganga/">LinkedIn ↗</a></p>
+<p align="center"><strong>Interested in collaborating on mechanical design, embedded sensing, thermal systems, or computational materials?</strong><br><a href="https://ogangaalbert.github.io/albert-oganga-portfolio/"><strong>Portfolio Website ↗</strong></a> · <a href="mailto:ogangaalbert005@gmail.com">ogangaalbert005@gmail.com</a> · <a href="https://www.linkedin.com/in/albert-oganga/">LinkedIn ↗</a></p>
 
 <!-- Banner & hobby GIFs local; technology icons by skillicons.dev; badges by shields.io -->
