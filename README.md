@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Albert Oganga — Mechanical Engineering and Mathematics at Alfred University, Class of 2029. Build. Measure. Understand." />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Albert Oganga — Mechanical Engineering and Mathematics at Alfred University, Class of 2029. Build. Measure. Understand." />
 </p>
 
 <p align="center">
