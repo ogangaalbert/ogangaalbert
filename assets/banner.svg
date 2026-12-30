@@ -1,36 +1,210 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Albert Oganga — Mechanical Engineering and Mathematics</title>
-  <desc id="desc">Dark engineering-notebook banner with cyan, amber and violet drafting geometry. Build, measure, understand.</desc>
+  <desc id="desc">Animated midnight blueprint banner featuring a sweeping 30 to 150 degree ultrasonic reticle, live thermal and IR spectrum curve, and drafting metadata.</desc>
+
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#203047" stroke-width="0.7"/></pattern>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2c"/><stop offset="1" stop-color="#0a101b"/></linearGradient>
-    <linearGradient id="edge"><stop stop-color="#5eead4"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1826"/>
+      <stop offset="55%" stop-color="#0c131f"/>
+      <stop offset="100%" stop-color="#080d16"/>
+    </linearGradient>
+
+    <radialGradient id="ambient" cx="0.8" cy="0.5" r="0.42">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#2dd4bf" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#080d16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sweepGlow" cx="0" cy="0" r="1">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0.03"/>
+    </radialGradient>
+
+    <linearGradient id="edgeRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="48%" stop-color="#5ba8e8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.1"/>
+      <stop offset="28%" stop-color="#5ba8e8" stop-opacity="0.95"/>
+      <stop offset="72%" stop-color="#a78bfa" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="gridMaskGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+
+    <mask id="gridMask">
+      <rect width="1200" height="360" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <pattern id="gridMinor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#1e2f46" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="gridMajor" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="url(#gridMinor)"/>
+      <path d="M80 0H0V80" fill="none" stroke="#28405f" stroke-width="0.9" stroke-opacity="0.7"/>
+    </pattern>
+
+    <linearGradient id="scanPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="18"/>
+    </clipPath>
+
+    <clipPath id="edgeClip">
+      <rect x="48" y="332" width="1104" height="6" rx="3"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-  <rect x="770" y="16" width="414" height="328" fill="url(#grid)"/>
-  <rect x="40" y="36" width="38" height="4" rx="2" fill="#5eead4"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="92" y="44" font-size="16" letter-spacing="3" fill="#a8b8cd">THE ENGINEERING NOTEBOOK</text>
-    <text x="48" y="134" font-size="67" font-weight="700" letter-spacing="-2" fill="#f1f5f9">Albert Oganga.</text>
-    <text x="50" y="180" font-size="25" fill="#b8c9df">Mechanical Engineering + Mathematics</text>
-    <text x="50" y="215" font-size="19" fill="#8299b5">Alfred University · Class of 2029</text>
-    <text x="50" y="297" font-size="20" font-weight="700" letter-spacing="3" fill="#5eead4">BUILD.</text>
-    <text x="154" y="297" font-size="20" font-weight="700" letter-spacing="3" fill="#fbbf24">MEASURE.</text>
-    <text x="310" y="297" font-size="20" font-weight="700" letter-spacing="3" fill="#c4b5fd">UNDERSTAND.</text>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background & blueprint grid -->
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#ambient)"/>
+    <rect width="1200" height="360" fill="url(#gridMajor)" mask="url(#gridMask)"/>
+
+    <!-- Subtle outer CAD border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="17.5" fill="none" stroke="#263952" stroke-width="1.5"/>
+
+    <!-- Top hairline metadata bar -->
+    <g font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace">
+      <circle cx="52" cy="40" r="4" fill="#5eead4">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="52" cy="40" r="4" fill="none" stroke="#5eead4" stroke-width="1">
+        <animate attributeName="r" values="4;11" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="68" y="44" font-size="12" letter-spacing="2.6" fill="#9fb4cc">THE ENGINEERING NOTEBOOK</text>
+
+      <line x1="298" y1="40" x2="730" y2="40" stroke="#24354c" stroke-width="1" stroke-dasharray="3 5"/>
+      <text x="1150" y="44" text-anchor="end" font-size="11.5" letter-spacing="1.6" fill="#6f87a5">SHEET 01 · REV 2026.12 · 4.00 GPA</text>
+    </g>
+
+    <!-- Left typography block -->
+    <g font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+      <text x="48" y="138" font-size="68" font-weight="700" letter-spacing="-2.4" fill="#f1f5f9">Albert Oganga<tspan fill="#5ba8e8">.</tspan></text>
+      <text x="51" y="182" font-size="24" font-weight="500" fill="#c3d4e8">Mechanical Engineering &amp; Mathematics</text>
+      <text x="51" y="213" font-size="17.5" fill="#7f96b3">Alfred University · Class of 2029 · Alfred, NY</text>
+    </g>
+
+    <!-- Subtle discipline chips -->
+    <g font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9">
+      <rect x="51" y="236" width="114" height="24" rx="4" fill="#132234" stroke="#2c4666"/>
+      <text x="108" y="252" text-anchor="middle" fill="#7dd3fc">CAD + MOTION</text>
+
+      <rect x="175" y="236" width="152" height="24" rx="4" fill="#132234" stroke="#2c4666"/>
+      <text x="251" y="252" text-anchor="middle" fill="#5eead4">EMBEDDED + CONTROLS</text>
+
+      <rect x="337" y="236" width="144" height="24" rx="4" fill="#132234" stroke="#2c4666"/>
+      <text x="409" y="252" text-anchor="middle" fill="#fde68a">GLASS + HPC / IR</text>
+    </g>
+
+    <!-- Motto row -->
+    <g font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="2.8">
+      <text x="51" y="302" fill="#5eead4">BUILD.</text>
+      <text x="148" y="302" fill="#fbbf24">MEASURE.</text>
+      <text x="286" y="302" fill="#60a5fa">UNDERSTAND.</text>
+    </g>
+
+    <!-- Right Instrument Bay: Sweeping 30°-150° Reticle + Glass Lattice + Live Spectrum -->
+    <g transform="translate(960 184)">
+      <!-- Reticle frame brackets -->
+      <path d="M-162 -106 V-126 H-142 M142 -126 H162 V-106 M-162 106 V126 H-142 M142 126 H162 V106" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-opacity="0.85"/>
+
+      <!-- Concentric blueprint rings -->
+      <circle r="118" fill="none" stroke="#2b4260" stroke-width="1.1"/>
+      <circle r="88" fill="none" stroke="#334e70" stroke-width="0.9" stroke-dasharray="3 7"/>
+      <circle r="56" fill="none" stroke="#5eead4" stroke-width="1" stroke-opacity="0.38"/>
+      <circle r="24" fill="none" stroke="#5ba8e8" stroke-width="0.9" stroke-opacity="0.45"/>
+
+      <!-- Axis crosshairs -->
+      <path d="M-142 0 H142 M0 -132 V132" stroke="#243a56" stroke-width="1"/>
+      <!-- 30° / 150° boundary rays -->
+      <path d="M0 0 L-102 -59 M0 0 L102 -59" stroke="#39597f" stroke-width="1" stroke-dasharray="3 4"/>
+
+      <!-- Angle labels -->
+      <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6e89aa">
+        <text x="-126" y="-62" text-anchor="end">30°</text>
+        <text x="0" y="-124" text-anchor="middle">90°</text>
+        <text x="126" y="-62" text-anchor="start">150°</text>
+      </g>
+
+      <!-- Subtle glass-network tetrahedral motif in background -->
+      <g stroke="#93c5fd" stroke-width="1" stroke-opacity="0.22" fill="#93c5fd" fill-opacity="0.25">
+        <path d="M-74 -48 L-28 -78 L24 -52 L68 -80 M-28 -78 L-10 -22 L24 -52" fill="none"/>
+        <circle cx="-74" cy="-48" r="2.8"/>
+        <circle cx="-28" cy="-78" r="3.4"/>
+        <circle cx="24" cy="-52" r="3"/>
+        <circle cx="68" cy="-80" r="2.6"/>
+        <circle cx="-10" cy="-22" r="2.5"/>
+      </g>
+
+      <!-- Animated sweeping ultrasonic radar cone (-60° to +60° around 90° up) -->
+      <g>
+        <path d="M0 0 L-22 -116 A118 118 0 0 1 22 -116 Z" fill="url(#sweepGlow)"/>
+        <line x1="0" y1="0" x2="0" y2="-118" stroke="#5eead4" stroke-width="2" filter="url(#softGlow)"/>
+        <animateTransform attributeName="transform" type="rotate" values="-58 0 0; 58 0 0; -58 0 0" dur="6.4s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Mapped echo / node points with soft pings -->
+      <g>
+        <circle cx="-64" cy="-44" r="4.5" fill="#5eead4"/>
+        <circle cx="-64" cy="-44" r="4.5" fill="none" stroke="#5eead4" stroke-width="1.2">
+          <animate attributeName="r" values="4.5;16" dur="3.2s" begin="0.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.85;0" dur="3.2s" begin="0.4s" repeatCount="indefinite"/>
+        </circle>
+
+        <circle cx="52" cy="-66" r="4.8" fill="#fbbf24"/>
+        <circle cx="52" cy="-66" r="4.8" fill="none" stroke="#fbbf24" stroke-width="1.2">
+          <animate attributeName="r" values="4.8;18" dur="3.2s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.85;0" dur="3.2s" begin="1.8s" repeatCount="indefinite"/>
+        </circle>
+
+        <circle cx="20" cy="-28" r="3.6" fill="#60a5fa"/>
+      </g>
+
+      <!-- Flowing live IR / thermal curve across lower reticle -->
+      <path d="M-150 68 C-124 68 -114 66 -98 52 C-84 40 -74 12 -62 12 C-50 12 -42 62 -24 62 C-6 62 4 38 18 38 C32 38 38 58 58 58 C78 58 86 24 100 24 C114 24 120 68 150 68"
+            fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" filter="url(#softGlow)"/>
+
+      <!-- Traveling tracer dot along the spectrum/thermal curve -->
+      <circle r="3.6" fill="#e0f2fe" filter="url(#softGlow)">
+        <animateMotion dur="5.5s" repeatCount="indefinite"
+          path="M-150 68 C-124 68 -114 66 -98 52 C-84 40 -74 12 -62 12 C-50 12 -42 62 -24 62 C-6 62 4 38 18 38 C32 38 38 58 58 58 C78 58 86 24 100 24 C114 24 120 68 150 68"/>
+      </circle>
+
+      <!-- Tiny instrument readout -->
+      <text x="0" y="102" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#6e89aa">SWEEP 30°–150° · IR / THERMAL</text>
+
+      <!-- Center origin pivot -->
+      <circle r="5" fill="#0f1826" stroke="#f1f5f9" stroke-width="2"/>
+    </g>
+
+    <!-- Bottom drafting gradient line + gliding light pulse -->
+    <g clip-path="url(#edgeClip)">
+      <rect x="48" y="334" width="1104" height="2.2" rx="1.1" fill="url(#edgeRule)" fill-opacity="0.85"/>
+      <rect x="48" y="333.5" width="160" height="3.2" rx="1.6" fill="url(#scanPulse)">
+        <animate attributeName="x" values="-160;1152" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
   </g>
-  <g transform="translate(981 172)" fill="none">
-    <circle r="119" stroke="#30425a"/>
-    <circle r="90" stroke="#3c566e" stroke-dasharray="3 8"/>
-    <circle r="59" stroke="#5eead4" stroke-opacity="0.45"/>
-    <path d="M-143 0H143M0-143V143" stroke="#30425a"/>
-    <path d="M0 0L-70-96A119 119 0 0 1 116-26Z" fill="#5eead4" fill-opacity="0.065"/>
-    <path d="M0 0L-70-96" stroke="#5eead4" stroke-width="2"/>
-    <path d="M-100 64L-44 14L13 41L58-43L106-68" stroke="#c4b5fd" stroke-width="2"/>
-    <g fill="#c4b5fd"><circle cx="-100" cy="64" r="4"/><circle cx="-44" cy="14" r="4"/><circle cx="13" cy="41" r="4"/><circle cx="58" cy="-43" r="4"/></g>
-    <circle cx="106" cy="-68" r="7" stroke="#fbbf24" stroke-width="2"/>
-    <circle cx="-70" cy="-96" r="5" fill="#5eead4"/>
-    <circle r="5" fill="#f1f5f9"/>
-    <path d="M-145-125V-145H-125M125 145H145V125" stroke="#5eead4" stroke-width="2"/>
-  </g>
-  <rect x="48" y="336" width="1104" height="2" fill="url(#edge)"/>
 </svg>
