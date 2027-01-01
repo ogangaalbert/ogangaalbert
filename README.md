@@ -33,6 +33,7 @@ I build and test mechanical and sensing systems, and I use computation to unders
 
 | Repository | Stack | Highlights |
 | :--- | :--- | :--- |
+| [**`titan-ev-battery-cooling`**](https://github.com/ogangaalbert/titan-ev-battery-cooling) | `ANSYS Fluent` `SolidWorks` `FEA` `Python` | **EV Battery Cold Plate Optimization** — 7 liquid-cooling topologies for a 24-cell module (`48–96 W`), `53` 3D CHT CFD runs (`38` `.cas.h5/.dat.h5` pairs), `6` editable Al 6061-T6 CAD bodies, `50 kPa` lid FEA (`SF = 21.1×`), and DFM/bench plan. |
 | [**`smart-cooling-duct`**](https://github.com/ogangaalbert/smart-cooling-duct) | `SolidWorks v01` `C++` `Mega 2560` `Python` | Adaptive thermal cooling duct: 10 printable `STEP`/`STL` parts (`0` interferences, `0°–90°` butterfly damper motion study), `A3` drawing, Modes `A–E` feedback firmware (`DHT11`, `L293D`, `SG90`), live Matplotlib dashboard, and 87-sample Mode `D` bench data. |
 | [**`ultrasonic-mapping-system`**](https://github.com/ogangaalbert/ultrasonic-mapping-system) | `C++` `Arduino` `Python` `SolidWorks v03` | Complete servo-driven 2D ultrasonic scanner: [`scanner.ino`](https://github.com/ogangaalbert/ultrasonic-mapping-system/blob/main/arduino/scanner.ino), USB serial & polar-to-Cartesian [`mapper.py`](https://github.com/ogangaalbert/ultrasonic-mapping-system/blob/main/python/mapper.py), printable `STEP`/`STL` CAD (`0` real clashes across `30°–150°`), motion studies, and bench photos. |
 | [**`smart-fuel-gauge-budget-tracker`**](https://github.com/ogangaalbert/smart-fuel-gauge-budget-tracker) | `MATLAB` `uifigure` `CSV / TXT` | **FuelSense** — single-file MATLAB dashboard ([`SmartFuelGaugeApp.m`](https://github.com/ogangaalbert/smart-fuel-gauge-budget-tracker/blob/main/SmartFuelGaugeApp.m)) with dynamic tank gauge, 4-tier warnings, 14-day depletion forecast, trip planner, usage history, and export reports. |
@@ -44,6 +45,15 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://ogangaalbert.github.io/albert-oganga-portfolio/portfolio/ev-battery-cold-plate-optimization/">
+  <img src="assets/projects/ev-battery-cold-plate.png" width="100%" alt="ANSYS Fluent 2027 R1 mid-plane velocity and temperature contours for EV Battery Cold Plate Optimization" />
+</a>
+<h3><a href="https://ogangaalbert.github.io/albert-oganga-portfolio/portfolio/ev-battery-cold-plate-optimization/">EV Battery Cold Plate Optimization</a></h3>
+<p><strong>Completed (CFD + FEA + CAD)</strong> · Thermal · ANSYS Fluent · SolidWorks · FEA</p>
+<p>Designing and evaluating liquid cooling architectures for a 24-cell battery module to improve temperature uniformity and minimize pumping power. Compares 7 topologies across <strong>53 3D CHT runs</strong>, 6 SolidWorks 2026 bodies, and a <code>50 kPa</code> thermo-elastic lid FEA (<code>SF = 21.1×</code>); halving TIM cuts peak <code>T</code> by <code>1.58 K</code> at <code>0 mW</code> extra pump power.</p>
+<p><a href="https://ogangaalbert.github.io/albert-oganga-portfolio/portfolio/ev-battery-cold-plate-optimization/"><strong>Case Study ↗</strong></a> · <a href="https://github.com/ogangaalbert/titan-ev-battery-cooling">Repo</a> · <a href="https://github.com/ogangaalbert/titan-ev-battery-cooling/blob/main/reports/titan_progress_report.pdf">PDF Report</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/ogangaalbert/smart-cooling-duct">
   <img src="assets/projects/smart-cooling-duct-cad.png" width="100%" alt="SolidWorks v01 assembly of the Smart Cooling Duct system" />
 </a>
@@ -52,6 +62,8 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Modular <strong>SolidWorks <code>v01</code></strong> cooling duct (10 printable <code>STEP</code>/<code>STL</code> parts, <code>0</code> interferences, <code>0°–90°</code> damper motion study, <code>A3</code> drawing) paired with an <strong>ELEGOO Mega 2560</strong>, <code>DHT11</code>, <code>L293D</code>, and <code>SG90</code> running Modes <code>A–E</code> with a live Python dashboard (87-sample Mode <code>D</code> test, fail-safe verified).</p>
 <p><a href="https://github.com/ogangaalbert/smart-cooling-duct"><strong>Repo ↗</strong></a> · <a href="https://github.com/ogangaalbert/smart-cooling-duct/blob/main/firmware/cooling_controller/cooling_controller.ino">C++</a> · <a href="https://github.com/ogangaalbert/smart-cooling-duct/blob/main/python/dashboard.py">Python</a> · <a href="https://github.com/ogangaalbert/smart-cooling-duct/tree/main/cad">CAD v01</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/ogangaalbert/ultrasonic-mapping-system">
   <img src="assets/projects/ultrasonic-v03-cad.png" width="100%" alt="SolidWorks v03 assembly of the ultrasonic mapping system" />
@@ -61,8 +73,6 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Integrates an <strong>ELEGOO Mega 2560</strong>, <strong>HC-SR04</strong>, and <strong>SG90 servo</strong> with a verified 3-part <strong>SolidWorks <code>v03</code></strong> mount (<code>74.8 mm</code> tall, <code>0</code> real clashes across <code>30°–150°</code>), embedded C++ sweep firmware (<code>10°</code> steps), and a Python polar-to-Cartesian 2D mapper.</p>
 <p><a href="https://github.com/ogangaalbert/ultrasonic-mapping-system"><strong>Repo ↗</strong></a> · <a href="https://github.com/ogangaalbert/ultrasonic-mapping-system/blob/main/arduino/scanner.ino">C++</a> · <a href="https://github.com/ogangaalbert/ultrasonic-mapping-system/blob/main/python/mapper.py">Python</a> · <a href="https://github.com/ogangaalbert/ultrasonic-mapping-system/tree/main/cad">CAD v03</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/ogangaalbert/smart-fuel-gauge-budget-tracker">
   <img src="assets/projects/fuelsense-ui.png" width="100%" alt="FuelSense MATLAB Dashboard showing 60.0% Healthy state" />
@@ -72,6 +82,8 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Single-file, 3-tab MATLAB application linking input validation, range/time-to-empty calculations, dynamic tank visualization with 4-tier warning thresholds, trip feasibility checks, 14-day depletion forecast, timestamped history, and CSV/TXT export.</p>
 <p><a href="https://github.com/ogangaalbert/smart-fuel-gauge-budget-tracker"><strong>Repo ↗</strong></a> · <a href="https://github.com/ogangaalbert/smart-fuel-gauge-budget-tracker/blob/main/SmartFuelGaugeApp.m">MATLAB Code</a> · <a href="https://github.com/ogangaalbert/smart-fuel-gauge-budget-tracker/blob/main/demo/fuelsense-demo.mp4">Demo Video</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/projects/cas-oxygen-deconv.png" width="100%" alt="IRIDIA oxygen-species IR deconvolution at R = 4.0 showing oxygen tricluster surge" />
 <h3>Computational IR Spectroscopy of CAS Glasses</h3>
@@ -79,8 +91,6 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Combined <strong>LAMMPS (SHIK potential)</strong> melt-quench MD, <strong>CHGNet</strong> relaxation, and <strong>IRIDIA</strong> normal-mode deconvolution across six <code>CaO–Al₂O₃–SiO₂</code> compositions (<code>R = 0.4–4.0</code>, ~1,000 atoms). Found oxygen triclusters (<code>TBO</code>) drive charge balance in peraluminous glasses while <code>Al[4]</code> remains dominant.</p>
 <p><code>LAMMPS</code> <code>SHIK</code> <code>CHGNet</code> <code>IRIDIA</code> <code>PyTorch/CUDA</code> <code>Slurm</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="assets/projects/ai-digital-twin-au.jpg" width="100%" alt="Albert Oganga presenting the AI-Powered Digital Twin poster at the Alfred University Energy Conference" />
 <h3>AI-Powered Digital Twin for Smart Battery Management</h3>
@@ -88,6 +98,8 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Co-authored with Johnson Jasson. Proposed a 5-stage CNN-driven digital twin architecture connecting IoT battery telemetry (<code>V, I, T</code>) to real-time <code>SOC/SOH</code> estimation and smart BMS control loops for renewable microgrids, comparing CNN, DNN, and traditional ML tradeoffs.</p>
 <p><code>Digital Twins</code> <code>CNNs</code> <code>BMS</code> <code>Energy Systems</code></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/projects/thermal-response.png" width="100%" alt="Plot of mean wax melting time versus hollow iron rod diameter across 60 trials" />
 <h3>Thermal Transport in Hollow Metal Rods</h3>
@@ -95,8 +107,6 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Controlled investigation across 10 hollow iron rod diameters (<code>5.04–17.40 mm</code>, fixed length and wall thickness). Mean thermal response time dropped <strong>46.8%</strong> (<code>75.82 s → 40.31 s</code>) with strong log-linear fit (<code>R = −0.982</code>, <code>R² = 0.964</code>) and <code>1.77%–2.20%</code> propagated uncertainty.</p>
 <p><code>Heat Transfer</code> <code>Regression</code> <code>Uncertainty Analysis</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="assets/projects/iron-corrosion-uvvis.png" width="100%" alt="Bar chart of UV-Vis corrosion rate by cation ionic radius with error bars" />
 <h3>Spectrophotometric Analysis of Iron Corrosion</h3>
@@ -104,11 +114,12 @@ I build and test mechanical and sensing systems, and I use computation to unders
 <p>Compared four <code>0.5 M</code> chloride electrolytes (<code>Mg²⁺</code>, <code>Ca²⁺</code>, <code>Na⁺</code>, <code>K⁺</code>) across 20 six-day immersion trials using Beer–Lambert UV-Vis calibration at <code>509.9 nm</code> (<code>R² = 0.998</code>). <code>K⁺</code> drove the highest corrosion rate (<code>0.0751 mm/yr</code> vs <code>0.0094</code> for <code>Mg²⁺</code>); UV-Vis cut uncertainty from <strong>40–72% → 2.1–2.6%</strong>.</p>
 <p><code>UV-Vis</code> <code>Beer–Lambert</code> <code>Materials</code> <code>Error Propagation</code></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <h3>Atomic Packing &amp; Ionic Transport in Lithium Silicate Glasses</h3>
-<p><strong>Ongoing ARGUS Fellowship</strong> · Aug 2026 – Present · <code>$748.18</code> Award</p>
-<p>Advisor: Dr. Caio Bragatto. Designing six <code>Li₂O–SiO₂</code> glass compositions (<code>0.30 ≤ x ≤ 0.50</code>) using density measurements and impedance spectroscopy (<code>50–400 °C</code>) to compare <code>APF</code> and <code>RUPF</code> packing metrics against ionic conductivity.</p>
-<p><code>Glass Science</code> <code>Impedance Spectroscopy</code> <code>ARGUS Fellowship</code></p>
+<p><strong>Ongoing ARGUS Fellowship</strong> · Aug 2026 – Present · <code>$748.18</code> Award · Advisor: Dr. Caio Bragatto</p>
+<p>Designing six <code>Li₂O–SiO₂</code> glass compositions (<code>0.30 ≤ x ≤ 0.50</code>) using density measurements and impedance spectroscopy (<code>50–400 °C</code>) to compare <code>APF</code> and <code>RUPF</code> packing metrics against ionic conductivity. <code>Glass Science</code> <code>Impedance Spectroscopy</code> <code>ARGUS Fellowship</code></p>
 </td>
 </tr>
 </table>
